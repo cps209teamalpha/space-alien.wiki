@@ -1,0 +1,12 @@
+** Project Deadlines:
+
+|Date|Deadline|Day|Met|
+|--+--+--+--|
+|10/16 10pm|Project Proposal|Friday|-|
+|10/23|Project Design|Friday||
+|10/28 10pm|Project Proof of Concept|Wednesday||
+|11/02 10pm|Project Alpha|Monday||
+|11/09 10pm|Project Beta|Monday||
+|11/16|Project Release & Report|Monday||
+
+[Home](https://github.com/cps209teamalpha/space-alien/wiki)
