@@ -1,5 +1,7 @@
 Welcome to the space-alien wiki!
 
+[Program Requirements](https://protect.bju.edu/cps/courses/cps209/docs/project/index.html)
+
 This will (eventually) include the following:
 
 * [Project Proposal](https://github.com/cps209teamalpha/space-alien/wiki/Project-Proposal)
