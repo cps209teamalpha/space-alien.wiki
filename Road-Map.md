@@ -1,5 +1,7 @@
 [Home](https://github.com/cps209teamalpha/space-alien/wiki)
 
+***
+
 **Project Deadlines**
 
 * Friday, 10/16
