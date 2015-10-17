@@ -9,4 +9,10 @@
 |11/09 10pm|[[https://protect.bju.edu/cps/courses/cps209/docs/project/6_beta.html][Project Beta]]|Monday|||
 |11/16|[[https://protect.bju.edu/cps/courses/cps209/docs/project/7_release.html][Project Release & Report]]|Monday|||
 
+** Project Roadmap:
+
+|Date|Deadline|Day|Met|
+|--+--+--+--|
+|||||
+
 [[https://github.com/cps209teamalpha/space-alien/wiki][Home]]
