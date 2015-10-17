@@ -6,7 +6,7 @@
 |10/23|[[https://protect.bju.edu/cps/courses/cps209/docs/project/3_design.html][Project Design]]|Friday||<--|
 |10/28 10pm|[[https://protect.bju.edu/cps/courses/cps209/docs/project/3_design.html#proof-of-concept-a-k-a-poc][Project Proof of Concept]]|Wednesday|||
 |11/02 10pm|[[https://protect.bju.edu/cps/courses/cps209/docs/project/5_alpha.html][Project Alpha]]|Monday|||
-|11/09 10pm|[[https://protect.bju.edu/cps/courses/cps209/docs/project/6_beta.html][Project Beta]]|Monday|||
+|11/09 10pm|[[https://protect.bju.edu/cps/courses/cps209/docs/project/6_beta.html][Project Beta]] - no new features after this point!|Monday|||
 |11/16|[[https://protect.bju.edu/cps/courses/cps209/docs/project/7_release.html][Project Release & Report]]|Monday|||
 
 ** Project Roadmap:
@@ -19,5 +19,5 @@
 |2||Friday 23||
 |3||Friday 30||
 |4||Friday 6||
-|5|Program mostly finished (Release on Monday)|Friday 13||
+|5|Program finished and mostly bug-free (Release on Monday)|Friday 13||
 [[https://github.com/cps209teamalpha/space-alien/wiki][Home]]
