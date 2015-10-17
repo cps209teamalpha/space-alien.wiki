@@ -11,8 +11,11 @@
 
 ** Project Roadmap:
 
-|Date|Deadline|Day|Met|
+|Week|Goal|Day|Met|
 |--+--+--+--|
-|||||
-
+|1|Settle on Project Idea|Friday 16|x|
+|2||||
+|3||||
+|4||||
+|5|Program mostly finished (Release on Monday)|Friday 13||
 [[https://github.com/cps209teamalpha/space-alien/wiki][Home]]
