@@ -9,4 +9,4 @@
 |11/09 10pm|Project Beta|Monday||
 |11/16|Project Release & Report|Monday||
 
-[Home](https://github.com/cps209teamalpha/space-alien/wiki)
+[[https://github.com/cps209teamalpha/space-alien/wiki][Home]]
