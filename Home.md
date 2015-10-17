@@ -9,6 +9,7 @@ This will (eventually) include the following:
     * [Anthony's Journal](https://github.com/cps209teamalpha/space-alien/wiki/Anthony's-Journal)
     * [Italo's Journal](https://github.com/cps209teamalpha/space-alien/wiki/Italo's-Journal)
     * [Kenneth's Journal](https://github.com/cps209teamalpha/space-alien/wiki/Kenneth's-Journal)
+    * [Matthew's Journal](https://github.com/cps209teamalpha/space-alien/wiki/Matthew's-Journal)
 * [Road Map](https://github.com/cps209teamalpha/space-alien/wiki/Road-Map)
 * Features: extract from proposal; show what is completed, what is not; explain how you met project requirements and anything extra
 * Instructions: how to play and win
