@@ -14,8 +14,8 @@
 |Week|Goal|Day|Met|
 |--+--+--+--|
 |1|Settle on Project Idea|Friday 16|x|
-|2||||
-|3||||
-|4||||
+|2||Friday 23||
+|3||Friday 30||
+|4||Friday 6||
 |5|Program mostly finished (Release on Monday)|Friday 13||
 [[https://github.com/cps209teamalpha/space-alien/wiki][Home]]
