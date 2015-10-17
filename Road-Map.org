@@ -11,6 +11,8 @@
 
 ** Project Roadmap:
 
+(list the work to be completed and divide it up into 1-week chunks; update the road map at the end of each week)
+
 |Week|Goal|Day|Met|
 |--+--+--+--|
 |1|Settle on Project Idea|Friday 16|x|
