@@ -2,7 +2,7 @@
 
 () = More like initial setup, not sure how much of this time to count
 
-|Date|Tasks Accomplished|Time Spent (hours)|
+|Date|Tasks Accomplished|Time Spent|
 |----+---------------------------------------------------------------+----|
 |(10/16)|(Set up github account and wiki)|(1 hr)|
 |10/16|Set up basic Widgets application with a label that moves with the arrow keys|10 min|
