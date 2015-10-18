@@ -1,6 +1,6 @@
 ## Introduction:
 
-An Arcade game drawing off of elements of Asteroids and Gallaga
+An Arcade game drawing off of elements of Asteroids and Galaga
 
 ## Details:
 
