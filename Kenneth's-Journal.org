@@ -2,6 +2,8 @@
 
 |Date|Tasks Accomplished|Time Spent (hours)|
 |----+---------------------------------------------------------------+----|
+|(10/16)|(Set up github account and wiki)|(1 hr)|
 |10/16|Set up basic Widgets application with a label that moves with the arrow keys|10 min|
+|(10/17)|(Worked on github wiki)|(1 hr)|
 
 [[https://github.com/cps209teamalpha/space-alien/wiki][Home]]
