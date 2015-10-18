@@ -2,7 +2,7 @@
 
 |Date|Deadline|Day|Met|Next|
 |--+--+--+--+--|
-|10/16 10pm|[[https://protect.bju.edu/cps/courses/cps209/docs/project/1_overview.html#the-proposal][Project Proposal]]|Friday|-|<--|
+|10/16 10pm|[[https://protect.bju.edu/cps/courses/cps209/docs/project/1_overview.html#the-proposal][Project Proposal]]|Friday|-||
 |10/23|[[https://protect.bju.edu/cps/courses/cps209/docs/project/3_design.html][Project Design]]|Friday||<--|
 |10/28 10pm|[[https://protect.bju.edu/cps/courses/cps209/docs/project/3_design.html#proof-of-concept-a-k-a-poc][Project Proof of Concept]]|Wednesday|||
 |11/02 10pm|[[https://protect.bju.edu/cps/courses/cps209/docs/project/5_alpha.html][Project Alpha]]|Monday|||
