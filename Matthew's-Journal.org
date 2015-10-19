@@ -2,6 +2,6 @@
 
 |Date|Tasks Accomplished|Time Spent (hours)|
 |----+---------------------------------------------------------------+----|
-|Th. 10/16|Met with team; discussed game concept|1 (hour)|
+|Th. 10/16|Met with team; discussed game concept|1|
 
 [[https://github.com/cps209teamalpha/space-alien/wiki][Home]]
