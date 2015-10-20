@@ -26,7 +26,7 @@ Our team is tasked with designing and programming a video game that consists of 
 
 * **A-Level:**
 
-    The game will feature network support for multiplayer mode. The players have to be careful not to shoot each other as they work together to defeat enemies.
+    The game will feature network support for multiplayer mode (II). The players have to be careful not to shoot each other as they work together to defeat enemies.
 
 * **Bonus:**
 
