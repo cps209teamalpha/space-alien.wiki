@@ -16,23 +16,23 @@ Our team is tasked with designing and programming a video game that consists of 
 
 * **C-Level:**
 
-    The player can fly around space and shoot oncoming enemies (include III and IV).
+    The player can fly around space (with acceleration / deceleration) and shoot oncoming enemies (include animation (III) and IV).
 
 * **B-Level:**
 
     The player can advance in levels once the player has a specific amount of kills.
 
+    The game will also implement sound (III) and game save/load (if conceptually possible) (I).
+
 * **A-Level:**
 
-    The ship will experience acceleration and deceleration in space when flying around. Instead of just moving place-to-place, the player will experience the ship slowing down or speeding up when flying around space.
-
-    The game will also feature network support for both co-operative and deathmatch multiplayer.
+    The game will feature network support for multiplayer mode. The players have to be careful not to shoot each other as they work together to defeat enemies.
 
 * **Bonus:**
 
     The player can change their ship design.
 
-    The game will implement different objectives for different levels. For example, one level could be passed by surviving a certain length of time with only a few shots.
+    The game will implement different objectives for different levels. For example, one level could be passed by surviving a certain length of time with only a few shots. Or, in multiplayer, the game could go from co-operative to deathmatch with the objective being to kill the other player.
 
 ***
 
