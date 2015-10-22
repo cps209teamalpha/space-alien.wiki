@@ -7,4 +7,6 @@ Feel free to play with the formatting as you please.
 |Date|Tasks Accomplished|Time Spent (hours)|
 |----+---------------------------------------------------------------+----|
 
+|10/22/15|Added a comment|No hours|
+
 [[https://github.com/cps209teamalpha/space-alien/wiki][Home]]
