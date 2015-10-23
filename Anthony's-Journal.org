@@ -8,5 +8,6 @@ Feel free to play with the formatting as you please.
 |----+---------------------------------------------------------------+----|
 
 |10/22/15|Added a comment|No hours|
+|10/22/15|Experimented with Enemies|1.5 hours|
 
 [[https://github.com/cps209teamalpha/space-alien/wiki][Home]]
