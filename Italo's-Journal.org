@@ -6,5 +6,5 @@ Feel free to play with the formatting as you please.
 
 |Date|Tasks Accomplished|Time Spent (hours)|
 |----+---------------------------------------------------------------+----|
-|test|
+|10/23/15|Image research/implementing a resources file w/ temporary art|2 hours|
 [[https://github.com/cps209teamalpha/space-alien/wiki][Home]]
