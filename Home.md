@@ -12,7 +12,7 @@ This will (eventually) include the following:
     * [Matthew's Journal](https://github.com/cps209teamalpha/space-alien/wiki/Matthew's-Journal)
 * [Road Map](https://github.com/cps209teamalpha/space-alien/wiki/Road-Map)
 * Features: extract from proposal; show what is completed, what is not; explain how you met project requirements and anything extra
-* Network Protocol
+* [Network Protocol](https://github.com/cps209teamalpha/space-alien/wiki/Network-Protocol)
 * Instructions: how to play and win
 * Test plan: test scripts and results
 * Screen shots: show off your project
