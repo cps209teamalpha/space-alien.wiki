@@ -1,0 +1,1 @@
+This is the format of messages sent through the network protocol:
