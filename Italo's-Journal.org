@@ -6,5 +6,5 @@ Feel free to play with the formatting as you please.
 
 |Date|Tasks Accomplished|Time Spent (hours)|
 |----+---------------------------------------------------------------+----|
-
+|test|
 [[https://github.com/cps209teamalpha/space-alien/wiki][Home]]
