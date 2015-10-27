@@ -7,6 +7,7 @@
 |10/23|Designed Network Protocol document on wiki|30 min|
 |10/26|Worked on player movement and project integration|2 hr|
 |10/27|Worked on main GUI some|30 min|
-||Total|4h 10m|
+|10/27|Worked on player-GUI integration|1 hr|
+||Total|5h 10m|
 
 [[https://github.com/cps209teamalpha/space-alien/wiki][Home]]
