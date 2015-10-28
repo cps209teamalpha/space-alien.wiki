@@ -9,5 +9,5 @@ Feel free to play with the formatting as you please.
 
 |10/22/15|Added a comment|No hours|
 |10/22/15|Experimented with Enemies|1.5 hours|
-|10/27/15|Rough Enemy Class implemented|2 hours|
+|10/27/15|Rough Enemy Class implemented|3 hours|
 [[https://github.com/cps209teamalpha/space-alien/wiki][Home]]
