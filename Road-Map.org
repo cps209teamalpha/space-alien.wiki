@@ -13,13 +13,13 @@
 
 |Feature|Date due|Team Member|Done|
 |--+--+--+--|
-|Player movement|???|Kenny||
-|Enemy/Obstacle movement/Shots|???|Anthony||
-|Collision detection|???|Italo||
-|Highscores|???|Matthew||
-|Main GUI|???|Matthew||
-|Menus|???|Matthew||
-|Graphics|???|Italo||
+|Player movement|10/28/15|Kenny||
+|Enemy/Obstacle movement/Shots|11/2/15|Anthony||
+|Collision detection|11/2/15|Italo||
+|Highscores|11/2/15|Matthew||
+|Main GUI|10/28/15|Matthew||
+|Menus|11/2/15|Matthew||
+|Graphics|10/28/15|Italo||
 | -- |B - Level| -- ||
 |Level advance|???|???||
 |Sound|???|???||
