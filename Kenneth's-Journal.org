@@ -10,6 +10,7 @@
 |10/27|Worked on player-GUI integration|1 hr|
 |10/27|Fixed merge conflict|30 min|
 |10/27|Implemented timer & connected to player movement|20 min|
-||Total|6h|
+|10/28|Smoothed out player movement & experimented with graphics rotation|30 min|
+||Total|6h 30 min|
 
 [[https://github.com/cps209teamalpha/space-alien/wiki][Home]]
