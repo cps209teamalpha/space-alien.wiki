@@ -9,5 +9,6 @@ Feel free to play with the formatting as you please.
 |10/23/15|Image research (over the past week) & implementing a resources file w/ temporary art|1 hour|
 |10/26/15|Adding alpha layers to the alien/asteroid pictures|30 minutes|
 |10/2/15| Basic unit collision... Overthought the concept..|1 hour|
-|Total hours: | 2:30|
+|11/3/15| Fixed Anthony's projectile position update issue. |30 minutes|
+|Total hours: | 3:00|
 [[https://github.com/cps209teamalpha/space-alien/wiki][Home]]
