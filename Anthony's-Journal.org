@@ -12,6 +12,6 @@ Feel free to play with the formatting as you please.
 |10/27/15|Rough Enemy Class implemented|3 hours|
 |10/28/15|Completed Enemy Class w/ Movement|1.5 hours|
 |11/2/15|Constructed Phaser class within player.h|2 hours|
-|11/3/15|Completed Phaser class|1 hour|
+|11/3/15|Completed Phaser class & Completed Project Alpha phase|1 hour|
 |Total Hours:|9 Hours|
 [[https://github.com/cps209teamalpha/space-alien/wiki][Home]]
