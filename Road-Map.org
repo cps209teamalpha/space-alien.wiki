@@ -32,6 +32,10 @@
 
 (list the work to be completed and divide it up into 1-week chunks; update the road map at the end of each week)
 
+|Project|Alpha|Summary|
+|--+--+--+--|
+|For the Project, we have accomplished the C-level goal for our team. The player can start the game, maneuver around the window, enemies move around, and the player can shoot. There are only a few bugs in the program currently. The player's movement "shakes" a small amount when rotating and the player phaser shoots only in one direction for right now. By B-level, our team should have these bugs solved. Our code freeze will be tonight at 10pm (11/4/15).| 
+
 |Week|Goal|Day|Met|
 |--+--+--+--|
 |1|Settle on Project Idea|Friday 16|x|
