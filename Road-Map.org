@@ -34,7 +34,13 @@
 
 |Project Alpha Summary|
 |--+--+--+--|
-|For the Project, we have accomplished the C-level goal for our team. The player can start the game, maneuver around the window, enemies move around, and the player can shoot. There are only a few bugs in the program currently. The player's movement "shakes" a small amount when rotating and the player phaser shoots only in one direction for right now. By B-level, our team should have these bugs solved.|
+|For the Project, we have accomplished the C-level goal for our team. The player can start the game, maneuver around the window, enemies move around, and the player can shoot. There are only a few bugs in the program currently. The player's movement "shakes" a small amount when rotating and the player phaser shoots only in one direction for right now. By B-level, our team should have these bugs solved.
+
+Bugs: 
+-	Player sometimes gets stuck on the sides when attempting to remain in boundaries. 
+-	Phaser shot needs to be fixed with the angle it shoots at and where it appears on the player. 
+The player moves about the screen by using the right and left arrow keys to rotate, pressing repeatedly the up arrow key to accelerate, and pressing the down key repeatedly to decelerate in space. The player can also shoot by pressing space bar to fire the ship’s phaser. Avoid all enemies to stay alive and destroy all the enemies on the screen. 
+|
 
 |Week|Goal|Day|Met|
 |--+--+--+--|
