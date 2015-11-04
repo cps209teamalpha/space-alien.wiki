@@ -21,9 +21,9 @@
 |Menus|11/2/15|Matthew||
 |Graphics|10/28/15|Italo||
 | -- |B - Level| -- ||
-|Level advance|???|???||
-|Sound|???|Italo||
-|Save/Load|???|???||
+|Level advance|11/09/15|Matthew||
+|Sound|11/09/15|Italo||
+|Save/Load|11/09/15|Anthony & Kenny||
 | -- |A - Level| -- ||
 |Network Support|???|???||
 | -- |Bonus| -- ||
