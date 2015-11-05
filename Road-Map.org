@@ -40,6 +40,13 @@ Bugs:
 -	Player sometimes gets stuck on the sides when attempting to remain in boundaries. 
 -	Phaser shot needs to be fixed with the angle it shoots at and where it appears on the player. 
 The player moves about the screen by using the right and left arrow keys to rotate, pressing repeatedly the up arrow key to accelerate, and pressing the down key repeatedly to decelerate in space. The player can also shoot by pressing space bar to fire the ship’s phaser. Avoid all enemies to stay alive and destroy all the enemies on the screen. 
+
+Team’s Total Hours Spent:  
+Anthony: 11 hours 
+Kenneth: 7 hours 50 minutes 
+Italo: 3 hours 
+Matthew: 2 hours 
+
 |
 
 |Week|Goal|Day|Met|
