@@ -27,7 +27,7 @@
 | -- |A - Level| -- ||
 |Network Support|???|???||
 | -- |Bonus| -- ||
-|Alterable ship design|???|???||
+|Alterable ship design|11/9/15|Anthony||
 |Objectives system|???|???||
 
 (list the work to be completed and divide it up into 1-week chunks; update the road map at the end of each week)
