@@ -3,31 +3,31 @@
 |Date|Deadline|Day|Met|Next|
 |--+--+--+--+--|
 |10/16 10pm|[[https://protect.bju.edu/cps/courses/cps209/docs/project/1_overview.html#the-proposal][Project Proposal]]|Friday|-||
-|10/23|[[https://protect.bju.edu/cps/courses/cps209/docs/project/3_design.html][Project Design]]|Friday|-|<--|
-|10/28 10pm|[[https://protect.bju.edu/cps/courses/cps209/docs/project/3_design.html#proof-of-concept-a-k-a-poc][Project Proof of Concept]]|Wednesday||<--|
+|10/23|[[https://protect.bju.edu/cps/courses/cps209/docs/project/3_design.html][Project Design]]|Friday|-||
+|10/28 10pm|[[https://protect.bju.edu/cps/courses/cps209/docs/project/3_design.html#proof-of-concept-a-k-a-poc][Project Proof of Concept]]|Wednesday|||
 |11/02 10pm|[[https://protect.bju.edu/cps/courses/cps209/docs/project/5_alpha.html][Project Alpha]]|Monday|||
-|11/09 10pm|[[https://protect.bju.edu/cps/courses/cps209/docs/project/6_beta.html][Project Beta]] - no new features after this point!|Monday|||
+|11/09 10pm|[[https://protect.bju.edu/cps/courses/cps209/docs/project/6_beta.html][Project Beta]] - no new features after this point!|Monday||<--|
 |11/16|[[https://protect.bju.edu/cps/courses/cps209/docs/project/7_release.html][Project Release & Report]]|Monday|||
 
 ** Project Roadmap:
 
 |Feature|Date due|Team Member|Done|
 |--+--+--+--|
-|Player movement|10/28/15|Kenny||
-|Enemy/Obstacle movement/Shots|11/2/15|Anthony||
-|Collision detection|11/2/15|Italo||
-|Highscores|11/2/15|Matthew||
-|Main GUI|10/28/15|Matthew||
-|Menus|11/2/15|Matthew||
-|Graphics|10/28/15|Italo||
+|Player movement|10/28/15|Kenny|Completed|
+|Enemy/Obstacle movement/Shots|11/2/15|Anthony|Completed|
+|Collision detection|11/2/15|Italo|Completed|
+|Highscores|11/2/15|Matthew|Completed|
+|Main GUI|10/28/15|Matthew|Completed|
+|Menus|11/2/15|Matthew|Completed|
+|Graphics|10/28/15|Italo|Completed|
 | -- |B - Level| -- ||
-|Level advance|11/09/15|Matthew||
-|Sound|11/09/15|Italo||
-|Save/Load|11/09/15|Anthony & Kenny||
+|Level advance|11/09/15|Matthew|Almost complete|
+|Sound|11/09/15|Italo|Completed|
+|Save/Load|11/09/15|Anthony & Kenny|Almost complete|
 | -- |A - Level| -- ||
 |Network Support|???|???||
 | -- |Bonus| -- ||
-|Alterable ship design|11/9/15|Anthony||
+|Alterable ship design|11/9/15|Anthony|Completed|
 |Objectives system|???|???||
 
 (list the work to be completed and divide it up into 1-week chunks; update the road map at the end of each week)
