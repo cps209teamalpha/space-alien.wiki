@@ -25,7 +25,7 @@
 |Sound|11/09/15|Italo|Completed|
 |Save/Load|11/09/15|Anthony & Kenny|Completed|
 | -- |A - Level| -- ||
-|Network Support|???|Kenny||
+|Network Support|???|Kenny|Under Development|
 | -- |Bonus| -- ||
 |Alterable ship design|11/9/15|Anthony|Completed|
 |Objectives system|???|???||
