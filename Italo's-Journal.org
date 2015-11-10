@@ -11,5 +11,7 @@ Feel free to play with the formatting as you please.
 |10/2/15| Basic unit collision... Overthought the concept..|1 hour|
 |11/3/15| Fixed Anthony's projectile position update issue. |30 minutes|
 |11/7/15| Worked on phaser collision/sound |2 hours|
-|Total hours: | 5:00|
+|11/8/15| Working on BGM. not yet completed | 1 hour|
+|11/9/15| collision updated, level advancement updated | 3 hours|
+|Total hours: | 8:00|
 [[https://github.com/cps209teamalpha/space-alien/wiki][Home]]
