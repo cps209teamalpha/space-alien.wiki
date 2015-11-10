@@ -13,5 +13,5 @@ Feel free to play with the formatting as you please.
 |11/7/15| Worked on phaser collision/sound |2 hours|
 |11/8/15| Working on BGM. not yet completed | 1 hour|
 |11/9/15| collision updated, level advancement updated | 3 hours|
-|Total hours: | 8:00|
+|Total hours: | 9:00|
 [[https://github.com/cps209teamalpha/space-alien/wiki][Home]]
