@@ -7,9 +7,10 @@
 |Sat. 10/31|More Research|1|
 |Mon. 11/02|Added highscore class|1|
 |Fri. 11/06|Decided not to use highscore class...|.5|
-|Sat. 11/07|Created level implementation|2|
+|Sat. 11/07|Created level advancement|2|
 |Sun. 11/08|Analyzing Kenny's code; created boss class|3|
-|*Total*||*10' 15"**jkjlk*|
+|Mon. 11/09|Some minor tweaks; reimplement broken level advancement|3|
+|Total||13' 15"|
 
 
 
