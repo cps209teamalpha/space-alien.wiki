@@ -18,6 +18,8 @@
 |11/07|Adding aliens and improving shots|1 hr|
 |11/08|Adding aliens and sound option|1 hr 40 min|
 |11/08|Save/Load capabilities|1 hr|
-||Total|12h|
+|11/09|Fixing bugs in shot deletion & player movement|30 min|
+|11/09|Implementing networking; beta commit|3 hours 10 min|
+||Total|15h 40 min|
 
 [[https://github.com/cps209teamalpha/space-alien/wiki][Home]]
