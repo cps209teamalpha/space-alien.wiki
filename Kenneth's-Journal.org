@@ -21,6 +21,7 @@
 |11/09|Fixing bugs in shot deletion & player movement|30 min|
 |11/09|Implementing networking; beta commit|3 hours 10 min|
 |11/10|Bug fixing in networking|20 min|
-||Total|16h|
+|11/10|Bug fixing in networking|1 hr 15 min|
+||Total|17h 15 min|
 
 [[https://github.com/cps209teamalpha/space-alien/wiki][Home]]
