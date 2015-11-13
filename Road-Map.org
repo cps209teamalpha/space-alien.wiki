@@ -51,7 +51,16 @@ Matthew: 2 hours
 
 |Milestone Beta Summary|
 |--+--+--+--|
-
+|At this milestone of the project, there are several new things that have been implemented. The game now has level advancement for the player after defeating all the enemy entities on the screen. Next, enemies are not just asteroids but enemies that will shoot back at the player. Player ship selection is now available upon starting the game with five ship choices. Sounds are now supported within gameplay and can be turned off before the start of the game. The player can also save/load their game during gameplay. Networking is implemented, but not currently supported.  How the game currently works is the player selects their ship, if they do not want to change they can just press the play button. Once they are in the game, the up key accelerates the ship and the down key decelerates the ship. The left and right arrow keys rotate the ship so it can point in the direction the player wants to go. To fire, the player presses the spacebar key to destroy enemies around them. The goal of the game is to destroy all the enemies and other floating entities within the game to advance to arrive at the last level. 
+Bugs: 
+•	Phaser shot moves slightly faster along x-axis of the main window 
+•	Game is prone to player shooting too much and causing lag issues 
+Team Member Hours:
+Anthony: 14 hours
+Kenny: 14 hours 10 minutes 
+Italo: 9 hours 
+Matthew: 13 hours 15 minutes 
+|
 |Week|Goal|Day|Met|
 |--+--+--+--|
 |1|Settle on Project Idea|Friday 16|x|
