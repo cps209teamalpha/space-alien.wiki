@@ -24,6 +24,7 @@
 |11/10|Bug fixing in networking|1 hr 15 min|
 |11/10|Fix Enemy class|45 min|
 |11/12|Some bug fixing & code cleanup|10 min|
-||Total|18h 10 min|
+|11/13|Poking at network bugs|40 min|
+||Total|18h 50 min|
 
 [[https://github.com/cps209teamalpha/space-alien/wiki][Home]]
