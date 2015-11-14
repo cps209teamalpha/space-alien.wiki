@@ -27,6 +27,7 @@
 |11/13|Poking at network bugs|40 min|
 |11/14|Code cleaning/bug fixing|30 min|
 |11/14|Got Networking synch issues fixed!|40 min|
-||Total|20h|
+|11/14|Fixed player/shot movement|40 min|
+||Total|20h 40m|
 
 [[https://github.com/cps209teamalpha/space-alien/wiki][Home]]
