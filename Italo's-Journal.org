@@ -13,5 +13,6 @@ Feel free to play with the formatting as you please.
 |11/7/15| Worked on phaser collision/sound |2 hours|
 |11/8/15| Working on BGM. not yet completed | 1 hour|
 |11/9/15| collision updated, level advancement updated | 3 hours|
+|11/13/15| god mode implemented, fixed some conditional statements, did some experiments with projectile creation/movement (none successful yet) | 2 hours|
 |Total hours: | 9:00|
 [[https://github.com/cps209teamalpha/space-alien/wiki][Home]]
