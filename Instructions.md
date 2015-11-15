@@ -12,9 +12,9 @@ To set up a network game:
 
 * One player selects the 'Server' radio button.
 
-* All other players select the 'Client' radio button and type the server player's IP Address into the 'Hostname' box at the bottom.
+* All other players select the 'Client' radio button and type the server player's IP Address into the 'Connect to' box at the bottom.
 
-* All client players must also select a unique name. Non-unique names will be rejected by the server.
+* All client players must also enter a unique name into the 'Connect as' box. Non-unique names will be rejected by the server.
 
 To play:
 
