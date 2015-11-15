@@ -28,7 +28,7 @@
 |Network Support|???|Kenny|Under Development|
 | -- |Bonus| -- ||
 |Alterable ship design|11/9/15|Anthony|Completed|
-|Objectives system|Anyone|11/16/15|Never Completed|
+|Objectives system|11/16/15|Anyone|Never Completed|
 
 (list the work to be completed and divide it up into 1-week chunks; update the road map at the end of each week)
 
