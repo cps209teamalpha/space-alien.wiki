@@ -13,6 +13,6 @@ This will (eventually) include the following:
 * [Road Map](https://github.com/cps209teamalpha/space-alien/wiki/Road-Map)
 * [Features](https://github.com/cps209teamalpha/space-alien/wiki/Features)
 * [Network Protocol](https://github.com/cps209teamalpha/space-alien/wiki/Network-Protocol)
-* Instructions: how to play and win
+* [Instruction](https://github.com/cps209teamalpha/space-alien/wiki/Instructions)
 * Test plan: test scripts and results
 * Screen shots: show off your project
