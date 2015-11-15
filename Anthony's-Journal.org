@@ -20,5 +20,6 @@ Feel free to play with the formatting as you please.
 |11/12/15|Fixing Bugs & Research|1 hour|
 |11/13/15|Fixing Bugs & Research|1.5 hours|
 |11/14/15|Fixing Bugs & Research|1.5 hours|
-|Total Hours:|18 Hours|
+|11/15/15|Game Testing & Fixing Bugs|1 hour|
+|Total Hours:|19 Hours|
 [[https://github.com/cps209teamalpha/space-alien/wiki][Home]]
