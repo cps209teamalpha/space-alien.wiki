@@ -10,7 +10,10 @@
 |Sat. 11/07|Created level advancement|2|
 |Sun. 11/08|Analyzing Kenny's code; created boss class|3|
 |Mon. 11/09|Some minor tweaks; reimplement broken level advancement|3|
-|Total||13' 15"|
+|Wed. 11/11|Analyzing Kenny's code; added some UI elements; worked on score tracking|2|
+|Fri. 11/13|More work on scores... a few bugfixes|1|
+|Sat. 11/14|Searching for the level advancement bug|3|
+|Total||17' 15"|
 
 
 
