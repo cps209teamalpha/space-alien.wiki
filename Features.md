@@ -16,4 +16,6 @@ Features from Proposal that were not completed:
 
     * Player shots will not harm other players.
 
-* The game will implement different objectives for different levels. The objective is simply to shoot all the asteroids.
+* The game will implement different objectives for different levels.
+
+    * The objective is simply to shoot all the asteroids.
