@@ -19,3 +19,9 @@ Features from Proposal that were not completed:
 * The game will implement different objectives for different levels.
 
     * The objective is simply to shoot all the asteroids.
+
+Features not explicitly mentioned in the Proposal:
+
+* The game tracks the highest score and your score.
+
+    * If your score is higher, a new highscore is set.
