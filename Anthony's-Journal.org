@@ -16,9 +16,9 @@ Feel free to play with the formatting as you please.
 |11/6/15|Reorganized Main Window files|0.5 hour|
 |11/7/15|Reorganized Main Window files|1 hour|
 |11/8/15|Completed Ship Selection Bonus|0.5 hour|
+|11/9/15|Networking Research|1 hour|
 |11/12/15|Fixing Bugs & Research|1 hour|
 |11/13/15|Fixing Bugs & Research|1.5 hours|
 |11/14/15|Fixing Bugs & Research|1.5 hours|
-|11/9/15|Networking Research|1 hour|
 |Total Hours:|18 Hours|
 [[https://github.com/cps209teamalpha/space-alien/wiki][Home]]
