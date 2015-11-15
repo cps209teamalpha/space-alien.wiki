@@ -42,10 +42,10 @@ Bugs:
 The player moves about the screen by using the right and left arrow keys to rotate, pressing repeatedly the up arrow key to accelerate, and pressing the down key repeatedly to decelerate in space. The player can also shoot by pressing space bar to fire the ship’s phaser. Avoid all enemies to stay alive and destroy all the enemies on the screen. 
 
 Team’s Total Hours Spent:  
-Anthony: 11 hours 
-Kenneth: 7 hours 50 minutes 
-Italo: 3 hours 
-Matthew: 2 hours 
+- Anthony: 11 hours 
+- Kenneth: 7 hours 50 minutes 
+- Italo: 3 hours 
+- Matthew: 2 hours 
 
 |
 
@@ -53,13 +53,13 @@ Matthew: 2 hours
 |--+--+--+--|
 |At this milestone of the project, there are several new things that have been implemented. The game now has level advancement for the player after defeating all the enemy entities on the screen. Next, enemies are not just asteroids but enemies that will shoot back at the player. Player ship selection is now available upon starting the game with five ship choices. Sounds are now supported within gameplay and can be turned off before the start of the game. The player can also save/load their game during gameplay. Networking is implemented, but not currently supported. 
 Bugs: 
-•	Phaser shot moves slightly faster along x-axis of the main window 
-•	Game is prone to player shooting too much and causing lag issues 
+-	Phaser shot moves slightly faster along x-axis of the main window 
+-	Game is prone to player shooting too much and causing lag issues 
 Team Member Hours:
-Anthony: 14 hours
-Kenny: 14 hours 10 minutes 
-Italo: 9 hours 
-Matthew: 13 hours 15 minutes |
+- Anthony: 14 hours
+- Kenny: 14 hours 10 minutes 
+- Italo: 9 hours 
+- Matthew: 13 hours 15 minutes |
 
 |Week|Goal|Day|Met|
 |--+--+--+--|
