@@ -58,7 +58,7 @@ Team Member Hours:
 - Anthony: 14 hours
 - Kenny: 14 hours 10 minutes 
 - Italo: 9 hours 
-- Matthew: 13 hours 15 minutes |
+- Matthew: 13 hours 15 minutes 
 
 |Week|Goal|Day|Met|
 |--+--+--+--|
