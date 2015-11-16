@@ -28,3 +28,7 @@ Features from Proposal that were not completed:
 * The game will implement different objectives for different levels.
 
     * The objective is now simply to shoot all the asteroids.
+
+***
+
+[Home](https://github.com/cps209teamalpha/space-alien/wiki)
