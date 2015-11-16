@@ -13,7 +13,8 @@
 |Wed. 11/11|Analyzing Kenny's code; added some UI elements; worked on score tracking|2|
 |Fri. 11/13|More work on scores... a few bugfixes|1|
 |Sat. 11/14|Searching for the level advancement bug; more bugfixes|3|
-|Total||19' 15"|
+|Sun. 11/15|The final push|~8|
+|Total||27' 15"|
 
 
 
