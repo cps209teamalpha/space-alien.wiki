@@ -15,4 +15,4 @@ This will (eventually) include the following:
 * [Network Protocol](https://github.com/cps209teamalpha/space-alien/wiki/Network-Protocol)
 * [Instructions](https://github.com/cps209teamalpha/space-alien/wiki/Instructions)
 * [Test Plan](https://github.com/cps209teamalpha/space-alien/wiki/Test-Plan)
-* Screen shots: show off your project
+* [Screenshots](https://github.com/cps209teamalpha/space-alien/wiki/Screenshots)
