@@ -1,14 +1,23 @@
-Completed features from the Proposal:
+C Level:
 
 * The player can fly around space (with acceleration / deceleration) and shoot oncoming enemies.
+
+B Level:
 
 * The player can advance in levels once the player has a specific amount of kills.
 
 * The game has sound and game save/load.
 
+A Level:
+
 * The game features network support for multiplayer mode.
 
+Bonus:
+
 * The player can change their ship design.
+
+
+
 
 Features from Proposal that were not completed:
 
@@ -18,10 +27,4 @@ Features from Proposal that were not completed:
 
 * The game will implement different objectives for different levels.
 
-    * The objective is simply to shoot all the asteroids.
-
-Features not explicitly mentioned in the Proposal:
-
-* The game tracks the highest score and your score.
-
-    * If your score is higher, a new highscore is set.
+    * The objective is now simply to shoot all the asteroids.
