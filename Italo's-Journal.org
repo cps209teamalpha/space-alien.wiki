@@ -15,6 +15,6 @@ Feel free to play with the formatting as you please.
 |11/9/15| collision updated, level advancement updated | 3 hours|
 |11/13/15| god mode implemented, fixed some conditional statements, did some experiments with projectile creation/movement (none successful yet) | 2 hours|
 |11/14/15| Discovered several bugs and fixed one | 1 hour|
-|11/15/15| Bug fixing & game testing (single & multiplayer) |3 hour|
+|11/15/15| Bug fixing & game testing (single & multiplayer), updating wiki & helping w/ test cases. |3:30 hour|
 |Total hours: | 15:00 hours|
 [[https://github.com/cps209teamalpha/space-alien/wiki][Home]]
