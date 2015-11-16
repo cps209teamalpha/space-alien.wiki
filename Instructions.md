@@ -36,7 +36,7 @@ To win:
 
 * Kill all enemies!
 
-* Don't get hit by alien shots, asteroids, or aliens!
+* This is a survival game, so don't get hit by alien shots, asteroids, or aliens!
 
 ***
 
