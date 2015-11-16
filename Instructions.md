@@ -37,3 +37,7 @@ To win:
 * Kill all enemies!
 
 * Don't get hit by alien shots, asteroids, or aliens!
+
+***
+
+[Home](https://github.com/cps209teamalpha/space-alien/wiki)
